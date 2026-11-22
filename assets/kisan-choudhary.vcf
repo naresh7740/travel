@@ -2,6 +2,7 @@ BEGIN:VCARD
 VERSION:3.0
 N:Choudhary;Kisan;;;
 FN:Kisan Choudhary
+ORG:Jagdish Tour And Travels
 TEL;TYPE=CELL:+918239396673
-ADR;TYPE=WORK:;;Barmer;Rajasthan;;;
+ADR;TYPE=WORK:;;Barmer;Rajasthan;;India
 END:VCARD

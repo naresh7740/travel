@@ -2,9 +2,8 @@
 .contact-people { display: grid; justify-items: center; gap: 24px; }
 .contact-details-card {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
-  gap: 48px;
   width: 100%;
   min-width: 0;
   max-width: 860px;
@@ -59,29 +58,8 @@
 .contact-details-list a { color: #245c49; }
 .contact-details-list a:hover { text-decoration: underline; }
 .vcard-download { gap: 9px; }
-.contact-details-qr {
-  display: grid;
-  justify-items: center;
-  gap: 10px;
-  color: #245c49;
-  font-size: .9rem;
-  font-weight: 700;
-  text-align: center;
-}
-.contact-details-qr img {
-  display: block;
-  width: min(220px, 42vw);
-  height: auto;
-  padding: 8px;
-  border: 1px solid rgb(36 92 73 / 14%);
-  border-radius: 12px;
-  background: #fff;
-  image-rendering: pixelated;
-}
 @media (max-width: 700px) {
-  .contact-details-card { grid-template-columns: minmax(0, 1fr); gap: 30px; padding: 24px; }
-  .contact-details-qr { grid-row: 1; }
-  .contact-details-qr img { width: 180px; }
+  .contact-details-card { grid-template-columns: minmax(0, 1fr); padding: 24px; }
   .contact-details-profile { gap: 14px; }
   .contact-details-profile > div { min-width: 0; }
   .contact-details-profile h2 { font-size: clamp(1.4rem, 7vw, 1.8rem); overflow-wrap: anywhere; }

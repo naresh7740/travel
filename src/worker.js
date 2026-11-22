@@ -117,6 +117,18 @@ export default {
     }
 
     const response = await env.ASSETS.fetch(request);
+    if (response.ok && url.pathname.toLowerCase().endsWith(".vcf")) {
+      const headers = new Headers(response.headers);
+      headers.set("content-type", "text/vcard; charset=utf-8");
+      headers.set("cache-control", "public, max-age=3600");
+      headers.delete("content-length");
+      headers.delete("etag");
+      return new Response(await response.text(), {
+        status: response.status,
+        statusText: response.statusText,
+        headers
+      });
+    }
     const contentType = response.headers.get("content-type") || "";
     if (!response.ok || request.method !== "GET" || !contentType.includes("text/html")) {
       return response;
